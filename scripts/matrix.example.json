@@ -1,0 +1,9 @@
+{
+  "timeoutSec": 180,
+  "prompt": "这是有限的接入测试，只读给出的资料文件，不执行其他动作。answers 为空时，第一行只写“问了一个问题”，附 agent-autoloop 代码块 {\"ask\":[{\"title\":\"选一个颜色\",\"text\":\"试跑\",\"options\":[\"蓝色\",\"绿色\"],\"key\":\"color\"}]}。answers 不为空时，最后一条消息只写“你选了绿色，试跑通过”，不要再提问。",
+  "cells": [
+    { "use": "claude", "model": "claude-haiku-5-5", "label": "claude · haiku" },
+    { "use": "codex", "effort": "low", "label": "codex · 默认模型" },
+    { "use": "opencode", "model": "deepseek/deepseek-v4-pro", "label": "opencode · deepseek-v4-pro" }
+  ]
+}
